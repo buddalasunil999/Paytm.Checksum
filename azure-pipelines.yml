@@ -32,7 +32,7 @@ steps:
     versionEnvVar: VersionNumber
 
 - task: NuGetCommand@2
-  displayName: 'NuGet push copy'
+  displayName: 'NuGet push'
   inputs:
     command: 'push'
     packagesToPush: '$(Build.ArtifactStagingDirectory)/**/*.nupkg;!$(Build.ArtifactStagingDirectory)/**/*.symbols.nupkg'
